@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alif Hafizh Syauqillah | Network & Web Portfolio</title>
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top border-bottom bg-body-tertiary">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#home">
+        <i class="bi bi-hdd-network me-1"></i> Alif.Net
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <!-- Fitur JS 1: Toggle Dark/Light Mode -->
+            <button id="themeToggle" class="btn btn-outline-primary btn-sm" aria-label="Ganti Tema">
+              <i class="bi bi-moon-stars-fill" id="themeIcon"></i> <span id="themeText">Dark</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME / HERO SECTION -->
+  <header id="home" class="hero-section py-5">
+    <div class="container py-lg-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-primary-subtle text-primary mb-2 px-3 py-2 rounded-pill">
+            XI TKJ 1 • SMKN 1 Blitar
+          </span>
+          <h1 class="display-5 fw-bold mb-3">
+            Halo, Saya <span class="text-primary">Alif Hafizh Syauqillah</span>
+          </h1>
+          <p class="lead text-body-secondary mb-4">
+            Siswa Teknik Komputer dan Jaringan yang berfokus pada infrastruktur jaringan MikroTik, routing Cisco, administrasi database, serta pengembangan aplikasi berbasis Java & Web.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#projects" class="btn btn-primary px-4">
+              <i class="bi bi-folder2-open me-1"></i> Lihat Project
+            </a>
+            <a href="#contact" class="btn btn-outline-secondary px-4">
+              Hubungi Saya
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center">
+          <div class="card border-0 shadow-sm p-4 bg-body-tertiary">
+            <div class="card-body">
+              <i class="bi bi-router display-1 text-primary mb-3"></i>
+              <h5 class="fw-semibold">Network & System Lab</h5>
+              <p class="small text-body-secondary mb-0">
+                Routing • Hotspot Management • OOP Java • SQL Database
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-5 bg-body-tertiary border-top border-bottom">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h2 class="fw-bold mb-3">Tentang Saya</h2>
+          <p class="text-body-secondary mb-4">
+            Saya adalah pelajar kelas XI jurusan Teknik Komputer dan Jaringan (TKJ) di SMKN 1 Blitar. Saya menyukai pemecahan masalah berbasis logika, perancangan topologi jaringan yang terstruktur, serta membangun solusi perangkat lunak yang efisien dan rapi.
+          </p>
+          <div class="row g-3 text-start">
+            <div class="col-md-6">
+              <div class="p-3 border rounded bg-body">
+                <small class="text-body-secondary d-block">Institusi</small>
+                <strong>SMKN 1 Blitar — XI TKJ 1</strong>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 border rounded bg-body">
+                <small class="text-body-secondary d-block">Fokus Kompetensi</small>
+                <strong>Network Engineering & Software Dev</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Keahlian Teknis</h2>
+        <p class="text-body-secondary">Teknologi dan perangkat lunak yang saya kuasai dalam praktikum dan proyek mandiri</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm skill-card">
+            <div class="card-body">
+              <i class="bi bi-wifi fs-2 text-primary mb-2"></i>
+              <h5 class="card-title fw-bold">MikroTik RouterOS</h5>
+              <p class="card-text small text-body-secondary">Konfigurasi Gateway, DHCP Server, Hotspot Wireless, dan Manajemen Bandwidth (Rate Limit).</p>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm skill-card">
+            <div class="card-body">
+              <i class="bi bi-diagram-3 fs-2 text-primary mb-2"></i>
+              <h5 class="card-title fw-bold">Cisco & Cabling</h5>
+              <p class="card-text small text-body-secondary">Desain topologi LAN, static/dynamic routing di Packet Tracer, serta instalasi kabel UTP T568B.</p>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm skill-card">
+            <div class="card-body">
+              <i class="bi bi-code-slash fs-2 text-primary mb-2"></i>
+              <h5 class="card-title fw-bold">Web & Bootstrap</h5>
+              <p class="card-text small text-body-secondary">Pengembangan antarmuka responsif menggunakan HTML5, CSS3, JavaScript, dan Bootstrap 5.</p>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm skill-card">
+            <div class="card-body">
+              <i class="bi bi-database fs-2 text-primary mb-2"></i>
+              <h5 class="card-title fw-bold">Java & MariaDB</h5>
+              <p class="card-text small text-body-secondary">Pemrograman Berorientasi Objek (Abstraction & Polymorphism) serta perancangan database relasional SQL.</p>
+              <div class="progress" style="height: 6px;">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="py-5 bg-body-tertiary border-top border-bottom">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Daftar Project</h2>
+        <p class="text-body-secondary">Gunakan filter di bawah untuk menyaring project berdasarkan kategori</p>
+      </div>
+
+      <!-- Fitur JS 2: Filter Kategori Project -->
+      <div class="d-flex justify-content-center flex-wrap gap-2 mb-4" id="filterButtons">
+        <button class="btn btn-primary btn-sm filter-btn active" data-filter="all">Semua</button>
+        <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="networking">Networking</button>
+        <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="programming">Programming</button>
+        <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="database">Database</button>
+      </div>
+
+      <div class="row g-4" id="projectList">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="networking">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-info-subtle text-info-emphasis align-self-start mb-2">Networking</span>
+              <h5 class="card-title fw-bold">Hotspot Gateway MikroTik hAP Lite</h5>
+              <p class="card-text small text-body-secondary flex-grow-1">
+                Konfigurasi router RB941-2nD sebagai gateway internet, DHCP Server lokal, dan Hotspot WLAN dengan limitasi bandwidth berbeda untuk profil Guru (2M) dan Siswa (1M).
+              </p>
+              <div class="mt-3 pt-2 border-top small text-body-secondary">
+                <strong>Tools:</strong> Winbox, MikroTik RouterOS
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="networking">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-info-subtle text-info-emphasis align-self-start mb-2">Networking</span>
+              <h5 class="card-title fw-bold">Multi-Router Topology & Routing</h5>
+              <p class="card-text small text-body-secondary flex-grow-1">
+                Perancangan simulasi jaringan antar-gedung menggunakan Cisco Packet Tracer lengkap dengan pembagian subnet IP dan tabel routing antar router.
+              </p>
+              <div class="mt-3 pt-2 border-top small text-body-secondary">
+                <strong>Tools:</strong> Cisco Packet Tracer
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="database">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-success-subtle text-success-emphasis align-self-start mb-2">Database</span>
+              <h5 class="card-title fw-bold">Sistem Basis Data Perpustakaan</h5>
+              <p class="card-text small text-body-secondary flex-grow-1">
+                Perancangan skema tabel relasional (<code>db_perpus_budi</code>) untuk manajemen buku, anggota, dan transaksi peminjaman menggunakan query SQL.
+              </p>
+              <div class="mt-3 pt-2 border-top small text-body-secondary">
+                <strong>Tools:</strong> MariaDB, SQL, Linux Terminal
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="programming">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-warning-subtle text-warning-emphasis align-self-start mb-2">Programming</span>
+              <h5 class="card-title fw-bold">Implementasi Java OOP (Abstraction)</h5>
+              <p class="card-text small text-body-secondary flex-grow-1">
+                Aplikasi konsol berbasis Java yang menerapkan konsep Object-Oriented Programming meliputi abstract class, pewarisan, dan polymorphism.
+              </p>
+              <div class="mt-3 pt-2 border-top small text-body-secondary">
+                <strong>Tools:</strong> Java JDK, VS Code
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-6">
+          <div class="text-center mb-4">
+            <h2 class="fw-bold">Kontak & Kolaborasi</h2>
+            <p class="text-body-secondary">Kirim pesan langsung atau terhubung melalui GitHub</p>
+          </div>
+          <!-- Fitur JS 3: Validasi Form & Notifikasi Interaktif -->
+          <form id="contactForm" class="card p-4 shadow-sm">
+            <div class="mb-3">
+              <label for="senderName" class="form-label">Nama Lengkap</label>
+              <input type="text" class="form-control" id="senderName" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="mb-3">
+              <label for="senderEmail" class="form-label">Email</label>
+              <input type="email" class="form-control" id="senderEmail" placeholder="nama@email.com" required />
+            </div>
+            <div class="mb-3">
+              <label for="senderMessage" class="form-label">Pesan</label>
+              <textarea class="form-control" id="senderMessage" rows="3" placeholder="Tulis pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">
+              <i class="bi bi-send me-1"></i> Kirim Pesan
+            </button>
+            <div id="formAlert" class="alert alert-success mt-3 d-none mb-0" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 bg-body-tertiary border-top text-center">
+    <div class="container">
+      <p class="mb-2 small text-body-secondary">
+        &copy; 2026 Alif Hafizh Syauqillah — XI TKJ 1 SMKN 1 Blitar
+      </p>
+      <a href="https://github.com/nupnyar222-hue" target="_blank" class="btn btn-sm btn-outline-secondary">
+        <i class="bi bi-github me-1"></i> GitHub: nupnyar222-hue
+      </a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
